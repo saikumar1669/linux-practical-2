@@ -1,0 +1,133 @@
+    1  python --version
+    2  python3 --version
+    3  gcc --version
+    4  git --version
+    5  go --version
+    6  go -- version
+    7  irb --version
+    8  man ls
+    9  pwd
+   10  ls
+   11  cd ~
+   12  mkdir lab1
+   13  cd lab1
+   14  pwd
+   15  mkdir docs temp backup
+   16  touch file1.txt file2.txt
+   17  ls
+   18  cat > file1.txt
+   19  seq 1 100 > numbers.txt
+   20  cat file1.txt
+   21  more numbers.txt
+   22  head numbers.txt
+   23  tail -n 5 numbers.txt
+   24  cp file1.txt docs/
+   25  cp file1.txt copy.txt
+   26  mv file2.txt docs/
+   27  mv copy.txt renamed.txt
+   28  ls
+   29  ls docs
+   30  rm renamed.txt
+   31  rmdir temp
+   32  rm -r backup
+   33  ls -R
+   34  cd ~/lab1
+   35  history > commands.txt
+   36  echo "# Practical 1: Linux Commands" > README.md
+   37  nano commands.txt
+   38  echo "# Practical 1: Linux Commands" > README.mdgit config --global user.name "Your Name"
+   39  git config --global user.email "you@example.com"
+   40  git init
+   41  git add .
+   42  git commit -m "Add Linux practical 1"
+   43  git branch -M main
+   44  git remote add origin https://github.com/saikumar1669/linux-practical-1.git
+   45  git push -u origin main
+   46  git config --global user.name "P SAI KUMAR"
+   47  git config --global user.email "psaikumarpsaikumar65@gmail.com"
+   48  git init
+   49  git add .
+   50  git commit -m "Add Linux practical 1"
+   51  git branch -M main
+   52  git remote add origin https://github.com/saikumar1669/linux-practical-1.git
+   53  git remote set-url origin https://github.com/saikumar1669/linux-practical-1.git
+   54  git remote -v
+   55  git push -u origin main
+   57  saikumar1669
+   58  git push -u origin main
+   59  gh auth login
+   60  5E61-8BEF
+   61  gh auth login
+   62  gh auth setup-git
+   63  git push -u origin main
+   64  git pull origin main --no-rebase --allow-unrelated-histories --no-edit -X ours
+   65  git push -u origin main
+   66  mkdir -p ~/lab2
+   67  cd ~/lab2
+   68  echo "Hello" > test.txt
+   69  ls -l test.txt
+   70  chmod u-r test.txt
+   71  cat test.txt          # Permission denied: no read access
+   72  chmod u+r test.txt
+   73  chmod u-w test.txt
+   74  echo "Hi" >> test.txt # Permission denied: no write access
+   75  chmod u+w,u+x test.txt
+   76  ls -l test.txt
+   77  chmod 644 test.txt    # rw-r--r--
+   78  ls -l test.txt
+   79  chmod 755 test.txt    # rwxr-xr-x
+   80  ls -l test.txt
+   81  sudo chown root test.txt
+   82  ls -l test.txt        # owner is now root
+   83  sudo chown $USER test.txt
+   84  umask
+   85  umask 077
+   86  touch private.txt     # -rw-------
+   87  umask 022
+   88  touch normal.txt      # -rw-r--r--
+   89  ls -l
+   90  mkdir -p ~/lab2
+   91  cd ~/lab2
+   92  echo "Hello" > test.txt
+   93  ls -l test.txt
+   94  chmod u-r test.txt
+   95  cat test.txt          # Permission denied: no read access
+   96  chmod u+r test.txt
+   97  chmod u-w test.txt
+   98  echo "Hi" >> test.txt # Permission denied: no write access
+   99  chmod u+w,u+x test.txt
+  100  ls -l test.txt
+  101  chmod 644 test.txt    # rw-r--r--
+  102  ls -l test.txt
+  103  chmod 755 test.txt    # rwxr-xr-x
+  104  ls -l test.txt
+  105  sudo chown root test.txt
+  106  ls -l test.txt        # owner is now root
+  107  sudo chown $USER test.txt
+  108  umask
+  109  umask 077
+  110  touch private.txt     # -rw-------
+  111  umask 022
+  112  touch normal.txt      # -rw-r--r--
+  113  ls -l
+  114  ps
+  115  top                   # press q to quit
+  116  sleep 300 &           # background job
+  117  jobs
+  118  fg %1                 # bring to foreground, then press Ctrl+Z
+  119  bg %1                 # resume in background
+  120  jobs
+  121  kill %1               # stop it
+  122  jobs
+  123  bg %1
+  124  jobs
+  125  kill %1
+  126  jobs
+  127  mkdir files
+  128  touch files/a.txt files/b.txt files/c.log
+  129  nano backup.sh
+  130  chmod +x backup.sh
+  131  ./backup.sh
+  132  ls backup
+  133  cd ~/lab2
+  134  history > commands.txt
